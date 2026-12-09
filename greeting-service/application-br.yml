@@ -1,0 +1,20 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: greeting-service
+management:                 # quais endpoints do Actuators serão incluindos/excluidos
+  endpoints:
+    web:
+      exposure:
+        include:
+          - "*"
+  endpoint:
+    health:                 # mostrar detalhes do endopoint health do actuator
+      show-details: ALWAYS
+greeting-service:           # propriedades definidas pelo usuário
+  greeting: "Olá"
+  default-value: "Mundo"
+
+
+# http://localhost:8888/application-br/default
